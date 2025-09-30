@@ -1,0 +1,53 @@
+
+.game{
+    
+    width: 300px;
+    text-align: center;
+    font-family:"Slabo 27px", serif ;
+    margin: auto;
+    padding: 25px;
+    font-weight: 550;
+}
+
+body{
+    background-color: rgb(26, 26, 94);
+    
+}
+/* rgba(0, 0, 225) */
+.game{
+    margin-top: 135px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.title{
+    background-color: rgba(0, 0, 241, 0.441);
+    color: rgb(250, 235, 215);
+
+    margin: 20px  5px;
+    padding: 10px 0;
+    font-size: 30px;
+}
+
+span{
+    color: antiquewhite;
+    font-size: 45px;
+}
+
+.square{
+    width: 90px;
+    height: 90px;
+    background-color:  rgba(0, 0, 241, 0.441) ;
+    float: left;
+    margin: 5px ;
+    font-size: 70px;
+    color: antiquewhite;
+    
+}
+
+.square:hover{
+    background-color: rgb(5, 5, 52);
+    cursor: pointer;
+
+}
